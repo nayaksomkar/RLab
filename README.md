@@ -1,12 +1,13 @@
 # R Practice Lab
 
-This folder contains simple and medium-level R practice experiments using sample CSV data only.
+This folder contains simple and medium-level R practice experiments using sample CSV and Excel data for hands-on learning.
 
 ## What is included
 
-- Basic R practice scripts for vectors, lists, and palindrome checks
-- Medium-level lab experiments for data analysis and reporting
-- Sample student dataset stored in CSV format for realistic practice
+- Basic R practice scripts for vectors, lists, matrices, and palindrome checks
+- Medium-level lab experiments for data analysis, reporting, and plotting
+- Sample student and exam datasets stored in CSV format for realistic practice
+- Additional practice scripts for Excel export/import and file handling
 
 ## Generated image
 
@@ -26,5 +27,14 @@ Here is the plot generated from the visual experiment:
 - `experiment_visual.R` - creates a bar plot and saves it as an image in the `images/` folder.
 - `experiment_data_cleaning.R` - removes incomplete rows and keeps only qualified students.
 - `experiment_report.R` - builds a short report table with key statistics.
+- `Q13.R` - checks whether a given year is a leap year.
+- `Q14.R` - demonstrates matrix creation and matrix multiplication.
+- `Q23.R` - reads data from the generated Excel file.
+- `Q24.R` - checks whether a string is a palindrome.
+- `Q26.R` - writes a sample data frame to `output.csv`.
+- `Q27.R` - appends a new row to `output.csv`.
+- `Q28.R` - calculates the mean exam score and plots the results.
+- `Q29.R` - reads the Excel workbook back into R.
+- `Q30.R` - writes a sample data frame to `df.xlsx`.
 
-Run the scripts in R or RStudio to explore the examples.
+Run the scripts in R or RStudio to explore the examples. The new Q13 to Q30 files are included as additional practice exercises for file handling, plotting, and data analysis.
